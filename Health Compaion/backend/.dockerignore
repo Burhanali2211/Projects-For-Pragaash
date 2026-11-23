@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+venv/
+wsl_venv/
+.env
+*.nemo

@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  kashmiri-stt:
+    build: .
+    container_name: kashmiri-stt-server
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+    volumes:
+      # Optional: Cache the models directory so it doesn't need to be downloaded again 
+      # if the container is rebuilt without the model baked in.
+      # By default, the Dockerfile builds the model into the image, so this isn't strictly necessary,
+      # but it's good practice.
+      - model_cache:/app/voice/
+
+volumes:
+  model_cache:
