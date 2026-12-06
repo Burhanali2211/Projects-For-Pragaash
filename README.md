@@ -1,117 +1,153 @@
-# 🌟 Pragaash: UT-Level State Innovation Showcase
-## Jammu & Kashmir Ecosystem Strengthening Initiative
+# 🌟 Projects For Pragaash — UT-Level Innovation Showcase
 
-![Project Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
+**Jammu & Kashmir Ecosystem Strengthening Initiative · Pragaash 2026**
+
+![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
 ![Event](https://img.shields.io/badge/Event-Pragaash%202026-blueviolet?style=for-the-badge)
-![Organization](https://img.shields.io/badge/Organized%20By-Pi%20Jam%20Foundation-orange?style=for-the-badge)
+![Organized By](https://img.shields.io/badge/Organized%20By-Pi%20Jam%20Foundation-orange?style=for-the-badge)
 
 ---
 
 ## 📖 Overview
 
-**Pragaash** (meaning *Light* or *Illumination* in Kashmiri) is a premier UT-level Innovation Showcase organized by the **Pi Jam Foundation**. This initiative serves as a platform to celebrate and scale student-led innovations from various districts across the Kashmir Valley.
-
-This repository is dedicated to the **Chillai Kalan Hackathon** projects. During the 40-day period of "Chillai Kalan"—the harshest phase of winter in Kashmir—students developed innovative solutions to local problems. This codebase serves as the central hub where mentors refine these "prototypes" into professional-grade, showcase-ready innovations.
+**Pragaash** (meaning *Light* or *Illumination* in Kashmiri) is a UT-level Innovation Showcase organized by the **Pi Jam Foundation**. Originating from the **Chillai Kalan Hackathon**, this repository serves as a unified showcase and codebase for student-led hardware, IoT, AI/ML, mobile, and full-stack web innovations addressing real-world challenges in Jammu & Kashmir—ranging from highway landslide prediction and wildlife monitoring to offline Kashmiri healthcare, artisan commerce, and sustainable fuel marketplaces.
 
 ---
 
-## 🎯 Our Mission
+## 🚀 Projects Included
 
-The Pi Jam Foundation aims to provide students with the digital skills and computational thinking needed to solve real-world problems. Through Pragaash, we aim to:
-- **Strengthen the Ecosystem:** Bridging the gap between school-level innovation and professional development.
-- **Empower Students:** Turning student ideas from the Chillai Kalan Hackathon into scalable solutions.
-- **Promote Local Innovation:** Solving challenges specific to the Jammu & Kashmir region (Flood prediction, agriculture, winter safety, etc.).
+| Project | Folder | Domain | Tech Stack |
+| :--- | :--- | :--- | :--- |
+| **SKICC Wildlife Tracking System** | [`AnimalBeltTrackingSystem/`](./AnimalBeltTrackingSystem) | IoT & Wildlife Safety | ESP8266/ESP32 (ESP-NOW), Node.js (Vercel), Upstash Redis, Leaflet HUD |
+| **CraftConnect** | [`CraftConnect/`](./CraftConnect) | Artisan E-Commerce | React 19, Vite, Framer Motion, React Router v7, PocketBase |
+| **Watan Sehat (Health Companion)** | [`Health Compaion/`](./Health%20Compaion) | Offline AI Healthcare | Python, FastAPI, Uvicorn, AI4Bharat IndicConformer (Kashmiri STT) |
+| **ALPROS (Landslide ML Model)** | [`Landslide ML Model/`](./Landslide%20ML%20Model) | Disaster Prediction & CV | Python, Flask, XGBoost, scikit-learn, OpenCV, scikit-image, RPi GPIO |
+| **Local Weather Station** | [`Local-Weather-Station/`](./Local-Weather-Station) | IoT & Environmental Tech | Flutter (Riverpod, Freezed, fl_chart, sqflite), Python FastAPI, MQTT |
+| **Posture Control Chair** | [`Posture-Control-Chair/`](./Posture-Control-Chair) | Smart Ergonomics & BLE | ESP32 Firmware, Flutter (Riverpod, Drift, flutter_blue_plus), ThingSpeak |
+| **Smart Briquettes** | [`Smart Briqquetes/`](./Smart%20Briqquetes) | Clean Energy Commerce | React 19, Vite, Express 5, Prisma ORM, PostgreSQL |
 
 ---
 
-## 📂 Repository Architecture
-
-We maintain a "Monorepo-lite" structure where each student project is managed as an independent module.
+## 📂 Repository Structure
 
 ```text
-root/
-├── [project-category]/
-│   ├── [project-slug]/
-│   │   ├── src/                # Core logic & source code
-│   │   ├── assets/             # Images, diagrams, hardware schematics
-│   │   ├── docs/               # Technical specs & user manuals
-│   │   ├── README.md           # Project-specific documentation
-│   │   └── requirements.txt    # OR package.json / pubspec.yaml
-├── .gitignore                  # Global ignore rules
-└── README.md                   # This document
+Projects-For-Pragaash/
+├── AnimalBeltTrackingSystem/        # Mesh-gateway wildlife tracker (firmware + Vercel API + HUD)
+│   ├── api/                         # Serverless endpoints (data.js, storage.js, update.js)
+│   ├── dashboard/                   # Live Leaflet dark HUD dashboard
+│   └── firmware/                    # Arduino sketches (animal_unit & gateway_node)
+├── CraftConnect/                    # Kashmiri artisan digital marketplace
+│   ├── backend/                     # PocketBase migrations & setup scripts
+│   ├── public/                      # Static assets
+│   └── src/                         # React frontend components, pages & contexts
+├── Health Compaion/                 # Watan Sehat Kashmiri offline health companion
+│   ├── backend/                     # FastAPI server & IndicConformer STT voice module
+│   ├── CLAUDE.md                    # Architecture & hardware specification
+│   └── README.md                    # Project setup & details
+├── Landslide ML Model/              # ALPROS landslide prediction & rescue analysis (NH-44)
+│   ├── src/                         # XGBoost training, Flask app, live CV & rescue analysis
+│   ├── requirements                 # Python package requirements
+│   └── run.bat / run.sh             # One-command launchers
+├── Local-Weather-Station/           # IoT weather & air quality monitor
+│   ├── backend/                     # FastAPI + MQTT sensor service
+│   └── lib/                         # Flutter cross-platform application
+├── Posture-Control-Chair/           # Smart posture monitoring system
+│   ├── docs/                        # PRD.MD & TRD.MD specifications
+│   ├── esp32_firmware/              # ESP32 BLE sensor firmware
+│   └── posture_chair_companion/     # Flutter BLE & ThingSpeak companion app
+├── Smart Briqquetes/                # Biomass & eco-briquette marketplace
+│   ├── api/                         # Serverless entry point
+│   ├── server/                      # Express API, JWT auth, Prisma schema & seed
+│   └── src/                         # React storefront & seller/admin dashboards
+├── .gitignore                       # Excludes build outputs, venvs, node_modules, models & secrets
+└── README.md                        # Repository overview & documentation
 ```
-
-### Common Categories
-- `environmental-tech`: Flood alerts, water conservation, etc.
-- `agri-tech`: Smart irrigation, vertical farming.
-- `safety-health`: Winter navigation, health monitoring.
-- `education`: Interactive learning tools.
 
 ---
 
-## 🛠 Mentor Contribution Workflow
+## 🛠 Project Summaries & Quick Start
 
-To maintain the integrity of the `main` branch, all mentors must follow this rigorous Git flow:
-
-### 1. Synchronization
-Always start by ensuring your local environment matches the latest stable release.
+### 1. Animal Belt Tracking System ([`AnimalBeltTrackingSystem/`](./AnimalBeltTrackingSystem))
+A mesh-gateway wildlife tracking solution built for SKICC using **ESP-NOW** wireless communication. Animal belt units (`firmware/animal_unit/`) broadcast telemetry to 5 zone gateway nodes (`firmware/gateway_node/`), which forward readings to a Vercel serverless API backed by Upstash Redis and visualized on a Leaflet map HUD (`dashboard/`).
 ```bash
-git checkout main
-git pull origin main
+cd AnimalBeltTrackingSystem
+npm install
+npm start
 ```
 
-### 2. Branch Assignment
-Every mentor is assigned a dedicated branch.
-- **Naming Convention:** `mentor/[your-name]` or `feature/[project-id]`
-- **Create your branch (first time only):**
-  ```bash
-  git checkout -b mentor/john-doe
-  ```
-- **Switching to branch:**
-  ```bash
-  git checkout mentor/john-doe
-  ```
-
-### 3. Project Initialization
-When starting a new project assigned to you:
-1. Create a sub-folder using kebab-case: `mkdir [project-category]/smart-flood-alert`.
-2. Initialize the project inside that folder.
-3. **DO NOT** add files to the root directory.
-
-### 4. The "Update & Push" Cycle
+### 2. CraftConnect ([`CraftConnect/`](./CraftConnect))
+A digital commerce platform connecting Kashmiri artisans (wood carvers, shawl makers, paper-mâché & embroidery artists) directly with buyers. Includes artisan storefronts, an education hub, and role-based dashboards powered by React 19 and PocketBase.
 ```bash
-git add .
-git commit -m "feat([project-slug]): detailed description of changes"
-git push origin mentor/[your-name]
+cd CraftConnect
+npm install
+npm run dev
+```
+
+### 3. Health Companion — Watan Sehat ([`Health Compaion/`](./Health%20Compaion))
+An offline-first Kashmiri health companion backend designed for Raspberry Pi 5 kiosk deployments, featuring **AI4Bharat IndicConformer** Speech-to-Text for Kashmiri (`ks`) audio transcription via FastAPI.
+> **Note:** Large model weights (`*.nemo`), `NeMo/`, and virtual environments are excluded by `.gitignore`. `backend/voice/downloader.py` automatically fetches the model on first run.
+```bash
+cd "Health Compaion/backend"
+python -m venv venv
+pip install -r requirements.txt
+uvicorn main:app --reload --host 0.0.0.0 --port 8000
+```
+
+### 4. ALPROS — Landslide ML Model ([`Landslide ML Model/`](./Landslide%20ML%20Model))
+The **Automatic Landscape Prediction & Rescue Optimization System** built for the Ramban–Banihal stretch (NH-44). Combines an **XGBoost** micro-zone risk classifier, **OpenCV** live camera motion detection, and **SSIM/HSV** post-disaster damage assessment in a Flask dashboard.
+```bash
+cd "Landslide ML Model"
+# Windows:
+.\run.bat
+# macOS / Linux:
+bash run.sh
+```
+
+### 5. Local Weather Station ([`Local-Weather-Station/`](./Local-Weather-Station))
+A Flutter IoT dashboard paired with a FastAPI + MQTT backend (`backend/`) that discovers local ESP32/Raspberry Pi environmental sensors (temperature, humidity, pressure, CO2, PM2.5) and compares indoor readings against live outdoor weather data.
+```bash
+# Backend
+cd Local-Weather-Station/backend
+pip install -r requirements.txt
+uvicorn app:app --reload
+
+# Flutter App
+cd Local-Weather-Station
+flutter pub get
+flutter run
+```
+
+### 6. Posture Control Chair ([`Posture-Control-Chair/`](./Posture-Control-Chair))
+An ergonomic smart-chair monitoring suite consisting of ESP32 BLE firmware (`esp32_firmware/esp32_firmware.ino`) and a Flutter companion app (`posture_chair_companion/`) supporting real-time BLE packet streaming, Drift/SQLite session logging, CSV export, and ThingSpeak sync.
+```bash
+cd Posture-Control-Chair/posture_chair_companion
+flutter pub get
+flutter run
+```
+
+### 7. Smart Briquettes ([`Smart Briqquetes/`](./Smart%20Briqquetes))
+An e-commerce marketplace and producer platform for wood, charcoal, sawdust, and biomass briquettes. Built with React 19 + Vite on the frontend and an Express 5 + Prisma (PostgreSQL) REST API in `server/`.
+```bash
+cd "Smart Briqquetes"
+npm install
+cd server && npm install
+# Configure DATABASE_URL in server/.env, then from Smart Briqquetes/:
+npm run dev:full
 ```
 
 ---
 
-## 💎 Technical Standards
+## 📦 Excluded Files & Clean Git Policy
 
-Mentors are expected to elevate the student projects to meet these standards:
-
-- **Modularity:** Code should be divided into logical components/modules.
-- **Documentation:** Every project must have its own `README.md` inside its folder.
-- **Clean Code:** Use meaningful variable names and follow language-specific style guides (PEP8 for Python, Airbnb for JS).
-- **Version Control:** Commit messages should follow [Conventional Commits](https://www.conventionalcommits.org/).
-
-> [!WARNING]
-> **Credential Safety:** Never commit API keys, environment variables, or private sensitive data. Use `.env` files and ensure they are ignored.
+To keep this repository lightweight and GitHub-friendly, `.gitignore` excludes heavy build artifacts, dependency caches, and sensitive files:
+- **Mobile & Flutter builds:** `build/`, `.dart_tool/`, `.gradle/`, `*.apk`, `*.ipa`
+- **Python environments & weights:** `venv/`, `wsl_venv/`, `__pycache__/`, `miniconda.sh`, `*.nemo`, `NeMo/`
+- **Node & hosting caches:** `node_modules/`, `dist/`, `.vercel/`
+- **Binaries, databases & secrets:** `*.exe`, `*.dll`, `pb_data/`, `*.sqlite`, `.env` (use `.env.example` templates where provided)
 
 ---
 
-## 🤝 Collaboration & Support
+## 🤝 Acknowledgements
 
-- **Pi Jam Mentors Group:** Check the assigned communication channel.
-- **Technical Lead:** Reach out for architectural guidance.
-- **Program Coordinator:** For event-related queries.
-
----
-
-<div align="center">
-  <br>
-  <i>"Nurturing Problem Solvers and Creators of Tommorow"</i>
-  <br>
-  <b>Pi Jam Foundation 🏺</b>
-</div>
+- **Pi Jam Foundation** — Program & ecosystem support for **Pragaash 2026**
+- **Chillai Kalan Hackathon** student innovators and mentors across Jammu & Kashmir
